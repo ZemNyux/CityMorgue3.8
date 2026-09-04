@@ -1,0 +1,6 @@
+{
+  "name": "City Morgue - Trap Metal Archive & Store",
+  "description": "Полная антология и мерч-каталог группы City Morgue (ZillaKami x SosMula x Thraxx): биография, плеер треков, история, концерты и магазин.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
